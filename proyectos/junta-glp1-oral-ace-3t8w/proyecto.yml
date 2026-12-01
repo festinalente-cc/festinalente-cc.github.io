@@ -1,0 +1,49 @@
+publicar: true
+
+titulo: Junta consultiva sobre sobrepeso con comorbilidades
+subtitulo: Mesas Medical y Acceso, con un GLP-1 oral como caso. Página de enlaces del equipo para la sesión del 4 de diciembre de 2026 en Bogotá.
+cliente: Asociación Colombiana de Endocrinología, Diabetes y Metabolismo (ACE)
+inicio: 2026-11
+fin_previsto: 2026-12
+fase: Ejecución
+
+equipo_titulo: Equipo del proyecto
+equipo:
+  - nombre: Carlos E. Builes-Montaño, MD, PhD
+    rol: Dirección, diseño y análisis; opera la votación y la captura de intervenciones, Festina Lente
+  - nombre: Alex Ramírez-Rincón, MD, MSc
+    rol: Presentación de la evidencia y coordinación por la ACE
+
+# Los panelistas no se publican: se identifican con un código (M01 a M08, A01 a A06).
+
+ahora:
+  titulo: Sesión del viernes 4 de diciembre, 8:00 a 17:00
+  texto: >-
+    En la sala se usan dos pantallas: la de sala, que se proyecta, y el guion, que es solo del moderador.
+    La votación se hace en la página de la junta; los ítems se agregan desde la pantalla de sala con el PIN.
+    El formulario previo cierra el jueves 3 de diciembre al mediodía.
+  enlace: https://festinalente-cc.github.io/junta-glp1-oral/tablero-4d12/
+  boton: Abrir la pantalla de sala
+
+cronograma:
+  - fecha: 2026-11-30
+    hito: Enlaces aprobados; sitio de panelistas, pantalla de sala, guion y votación publicados
+    estado: hecho
+  - fecha: 2026-12-01
+    hito: Envío del formulario previo a los panelistas
+    estado: pendiente
+  - fecha: 2026-12-03
+    hito: Cierre del formulario previo al mediodía y carga de los ítems de votación
+    estado: pendiente
+  - fecha: 2026-12-04
+    hito: Sesión en Bogotá (mesa Medical en la mañana, sesión conjunta, mesa Acceso en la tarde)
+    estado: pendiente
+
+novedades:
+  - fecha: 2026-11-30
+    texto: Se publica esta página con los enlaces de la sesión.
+
+contacto: cbuiles@festinalente.cc
+
+pie_texto: >-
+  Página de uso interno del equipo. No la comparta con los panelistas: ellos tienen su propio sitio.
