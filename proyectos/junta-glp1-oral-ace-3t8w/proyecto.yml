@@ -21,7 +21,7 @@ ahora:
   texto: >-
     En la sala se usan dos pantallas: la de sala, que se proyecta, y el guion, que es solo del moderador.
     La votación se hace en la página de la junta; los ítems se agregan desde la pantalla de sala con el PIN.
-    El formulario previo cierra el jueves 3 de diciembre al mediodía.
+    El formulario previo cierra el miércoles 2 de diciembre a las 7:00 p. m.
   enlace: https://festinalente-cc.github.io/junta-glp1-oral/tablero-4d12/
   boton: Abrir la pantalla de sala
 
@@ -32,8 +32,11 @@ cronograma:
   - fecha: 2026-12-01
     hito: Envío del formulario previo a los panelistas
     estado: pendiente
+  - fecha: 2026-12-02
+    hito: Cierre del formulario previo a las 7:00 p. m.
+    estado: pendiente
   - fecha: 2026-12-03
-    hito: Cierre del formulario previo al mediodía y carga de los ítems de votación
+    hito: Agregado del formulario previo en las diapositivas y carga de los ítems de votación
     estado: pendiente
   - fecha: 2026-12-04
     hito: Sesión en Bogotá (mesa Medical en la mañana, sesión conjunta, mesa Acceso en la tarde)

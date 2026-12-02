@@ -14,7 +14,7 @@ Todos los enlaces de la sesión en un solo lugar. Las direcciones de la pantalla
 | Qué | Cuándo | Enlace |
 | --- | --- | --- |
 | Sitio de panelistas | Desde el 1 de diciembre | [Abrir](https://festinalente-cc.github.io/junta-glp1-oral/) |
-| Formulario previo (KoboToolbox) | Cierra el jueves 3 de diciembre al mediodía | [Abrir](https://ee.kobotoolbox.org/x/rNqv62Fb) |
+| Formulario previo (KoboToolbox) | Cierra el miércoles 2 de diciembre a las 7:00 p. m. | [Abrir](https://ee.kobotoolbox.org/x/rNqv62Fb) |
 | Formulario de cierre (KoboToolbox) | En la sala, al cierre de cada mesa | [Abrir](https://ee.kobotoolbox.org/x/dzVQ1EmZ) |
 | Encuesta de satisfacción del patrocinador | Después del formulario de cierre | [Abrir](https://forms.office.com/Pages/ResponsePage.aspx?id=gZqlGKjuMEyUitiCTNwlgFg1mQIc6nxOu-GP0TXG2MVUQ1pVRlFJRDJXR0NNODBFM1lXVlFXOFVUTS4u) |
 
