@@ -24,11 +24,11 @@ Una sola ronda, anónima. Los panelistas llegan con el código que se proyecta; 
 
 | Hora | Lista | Página de votación |
 | --- | --- | --- |
+| 9:07 | Medical 1 · Pérdidas de oportunidad | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m1](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m1) |
+| 9:13 | Medical 2 · Factores de decisión | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m2](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m2) |
 | 9:20 | Medical · Matriz de roles profesionales | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=roles](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=roles) |
-| 11:38 | Medical 1 · Pérdidas de oportunidad | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m1](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m1) |
-| 11:43 | Medical 2 · Factores de decisión | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m2](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m2) |
-| 11:48 | Medical 3 · Incertidumbres | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m3](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m3) |
-| 11:53 | Medical 4 · Necesidades de evidencia | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m4](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m4) |
+| 11:24 | Medical 3 · Incertidumbres | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m3](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m3) |
+| 11:50 | Medical 4 · Necesidades de evidencia | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m4](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m4) |
 | 14:42 | Acceso 1 · Diabetes tipo 2 | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a1](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a1) |
 | 15:33 | Acceso 2 · Ruta en sobrepeso | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a2](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a2) |
 | 16:30 | Acceso 3 · Criterios de decisión | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a3](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a3) |
@@ -41,12 +41,12 @@ Cada bloque abre solo sus diapositivas, en el orden en que se proyectan.
 
 | Hora | Bloque | Diapositivas | Enlace |
 | --- | --- | --- | --- |
-| 8:00 | Bienvenida, reglas y bloques 1 y 2 | 12 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m01/visor.html) |
+| 8:00 | Bienvenida, reglas, bloques 1 y 2 y votaciones 1 y 2 | 15 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m01/visor.html) |
 | 9:20 | Roles profesionales | 6 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m02/visor.html) |
 | 9:50 | Bloques 3 y 4: selección de la intervención y resultados | 2 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m03/visor.html) |
 | 10:35 | Presentación de evidencia | 29 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m04/visor.html) |
-| 11:00 | Bloque 5: discusión de la evidencia | 2 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m05/visor.html) |
-| 11:30 | Bloque 6 y votación de prioridades | 6 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m06/visor.html) |
+| 11:00 | Bloque 5: discusión de la evidencia y votación 3 | 3 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m05/visor.html) |
+| 11:30 | Bloque 6 y votación 4 | 2 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m06/visor.html) |
 | 12:00 | Sesión conjunta de las dos mesas | 5 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m07/visor.html) |
 | 12:45 | Formulario de cierre y encuesta de la mesa Medical | 2 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m08/visor.html) |
 
