@@ -30,7 +30,7 @@ Una sola ronda, anónima. Los panelistas llegan con el código que se proyecta; 
 | 11:24 | Medical 3 · Incertidumbres | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m3](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m3) |
 | 11:50 | Medical 4 · Necesidades de evidencia | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m4](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=m4) |
 | 14:42 | Acceso 1 · Diabetes tipo 2 | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a1](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a1) |
-| 15:33 | Acceso 2 · Ruta en sobrepeso | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a2](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a2) |
+| 15:18 | Acceso 2 · Ruta en sobrepeso | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a2](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a2) |
 | 16:30 | Acceso 3 · Criterios de decisión | [https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a3](https://festinalente-cc.github.io/junta-glp1-oral/votar/?l=a3) |
 
 ## Presentaciones por bloque
@@ -43,7 +43,7 @@ Cada bloque abre solo sus diapositivas, en el orden en que se proyectan.
 | --- | --- | --- | --- |
 | 8:00 | Bienvenida, reglas, bloques 1 y 2 y votaciones 1 y 2 | 15 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m01/visor.html) |
 | 9:20 | Roles profesionales | 6 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m02/visor.html) |
-| 9:50 | Bloques 3 y 4: selección de la intervención y resultados | 2 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m03/visor.html) |
+| 9:35 | Bloques 3 y 4: selección de la intervención y resultados | 2 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m03/visor.html) |
 | 10:35 | Presentación de evidencia | 29 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m04/visor.html) |
 | 11:00 | Bloque 5: discusión de la evidencia y votación 3 | 3 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m05/visor.html) |
 | 11:30 | Bloque 6 y votación 4 | 2 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-m06/visor.html) |
@@ -56,7 +56,7 @@ Cada bloque abre solo sus diapositivas, en el orden en que se proyectan.
 | --- | --- | --- | --- |
 | 13:45 | Apertura de la mesa y presentación de evidencia en diabetes tipo 2 | 14 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-a01/visor.html) |
 | 13:55 | Diabetes tipo 2: preguntas 1 a 5 y votación | 4 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-a02/visor.html) |
-| 15:05 | Sobrepeso con comorbilidades: preguntas 6 a 8 y votación | 2 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-a03/visor.html) |
+| 14:50 | Sobrepeso con comorbilidades: preguntas 6 a 8 y votación | 2 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-a03/visor.html) |
 | 15:40 | Roles profesionales | 1 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-a04/visor.html) |
 | 15:50 | Financiación y contratación: preguntas 9 y 10 | 1 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-a05/visor.html) |
 | 16:30 | Votación de criterios | 1 | [Abrir](https://carlosestebanbuiles.github.io/presentaciones/junta-glp1-oral-2026-12-04-a06/visor.html) |
@@ -75,3 +75,5 @@ Esta página reúne enlaces; no reemplaza el guion ni los paquetes documentales 
 - Ensayo de la votación con varios celulares.
 - Códigos de votación y del formulario de cierre en las diapositivas.
 - PIN definitivo de la votación antes de la sesión.
+- Pausas: 10:20 a 10:35 en Medical y 15:25 a 15:40 en Acceso.
+- Resultados de la mañana para el bloque puente y para roles en Acceso: pantalla de sala, vista Votación, «Proyectar el resumen de Medical».
