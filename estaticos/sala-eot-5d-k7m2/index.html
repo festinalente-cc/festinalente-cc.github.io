@@ -225,6 +225,7 @@ document.getElementById("rec-fichas").innerHTML = grupos.map(b => `<h3>${esc(b.t
   const f = D.fichas.find(x => x.n === q.n);
   return `<li><a href="${esc(visor(f.slug))}" target="ficha"><strong>P${String(q.n).padStart(2, "0")} · ${esc(q.t)}</strong><small>Ficha de evidencia</small></a></li>`; }).join("") + `</ul>`).join("");
 document.getElementById("ul-otros").innerHTML =
+  `<li><a href="guion/" target="guion" rel="noopener"><strong>Guion del moderador</strong><small>Por pregunta: evidencia, solidez y paso a estándar. Se abre en otra ventana; no se proyecta.</small></a></li>` +
   `<li><a href="https://claude.ai/artifact/RSJcbcnYh57CgttusvVkVH" target="consulta" rel="noopener"><strong>Preguntar a Claude · consulta del moderador</strong><small>Fichas y afirmaciones con datos de la ronda 1; requiere cuenta de Claude. No se proyecta.</small></a></li>` +
   `<li><a href="${esc(CARPETA)}" target="presentacion"><strong>Carpeta de la sesión</strong><small>Todas las presentaciones del día, en el sitio de presentaciones</small></a></li>` +
   `<li><a href="${esc(CARPETA + "soporte-fichas-de-evidencia/")}" target="presentacion"><strong>Carpeta de fichas de evidencia</strong><small>P01 a P19</small></a></li>`;
