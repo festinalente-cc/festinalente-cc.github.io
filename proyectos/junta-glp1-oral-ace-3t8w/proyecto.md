@@ -7,6 +7,7 @@ Todos los enlaces de la sesión en un solo lugar. Las direcciones de la pantalla
 | Pantalla de sala | Se proyecta; desde ella se agregan ítems y se muestran códigos y resultados | [Abrir](https://festinalente-cc.github.io/junta-glp1-oral/tablero-4d12/) |
 | Guion punto a punto | Solo el moderador; no se proyecta | [Abrir](https://festinalente-cc.github.io/junta-glp1-oral/tablero-4d12/guion/) |
 | Captura de intervenciones (KoboToolbox) | Carlos; un envío por intervención | [Abrir](https://ee.kobotoolbox.org/x/FzBFve4f) |
+| Fichas de los estudios, con consulta | Equipo y moderadores; requiere cuenta de Claude con acceso compartido | [Abrir](https://claude.ai/artifact/2s8AcUTCzC1ipzaJNtoX6o) |
 | Hoja de datos de las votaciones | Respaldo: ítems y votos | [Abrir](https://docs.google.com/spreadsheets/d/1Qvr2Lus104vG9VDFlGPFpYwDAs7nPIpu1iB3t1-Cuq4/edit) |
 
 ## Para los panelistas
