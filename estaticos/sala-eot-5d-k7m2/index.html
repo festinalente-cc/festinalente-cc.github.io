@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Consenso EOT · Sesión del 5 de diciembre · Sala</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Pantalla de sala de la sesión presencial del consenso EOT. Misma lógica que el tablero de la junta de GLP-1 oral:
+   a la izquierda el bloque en curso con sus accesos; a la derecha la agenda. Sin resultados de votación (no se muestran en vivo). */
+:root{
+  --fondo:#f6f8fa; --papel:#ffffff; --tinta:#16242f; --tenue:#5a6b78; --linea:#d5dee6;
+  --marino:#123651; --azul:#18649d; --bruma:#e3ecf4; --ambar:#b96a0c;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif; --cuerpo:"Public Sans",Arial,Helvetica,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --fondo:#0e1820; --papel:#15222d; --tinta:#e6edf2; --tenue:#9fb0bd; --linea:#2a3b48;
+  --marino:#9cc4e4; --azul:#7db6e0; --bruma:#1c2e3c; --ambar:#f0b35c; color-scheme:dark; } }
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:var(--cuerpo);font-size:17px;line-height:1.45;min-height:100vh;display:flex;flex-direction:column}
+.cinta{background:#123651;color:#fff;border-bottom:4px solid #e0902a}
+.cinta .in{max-width:1600px;margin:0 auto;padding:12px 24px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between}
+.cinta b{font-family:var(--display);letter-spacing:.02em;font-size:18px}
+.cinta nav{display:flex;gap:8px;flex-wrap:wrap}
+.cinta nav a{font-weight:600;padding:6px 14px;border-radius:5px;border:1px solid #ffffff44;color:#fff;text-decoration:none;font-size:15px}
+.cinta nav a[aria-current="page"]{background:#fff;color:#123651;border-color:#fff}
+#reloj{font-family:var(--display);font-weight:700;font-size:26px;font-variant-numeric:tabular-nums}
+a:focus-visible,button:focus-visible{outline:3px solid #e0902a;outline-offset:2px}
+main{max-width:1600px;width:100%;margin:0 auto;padding:22px 24px 30px;flex:1}
+section[hidden]{display:none}
+h1{font-family:var(--display);font-size:26px;margin:0 0 6px;color:var(--marino)}
+h2{font-family:var(--display);font-size:18px;margin:0 0 10px;color:var(--marino)}
+h3{font-family:var(--display);font-size:15px;margin:14px 0 6px;color:var(--tenue);text-transform:uppercase;letter-spacing:.08em}
+.tenue{color:var(--tenue);font-size:14.5px}
+.sala{display:grid;gap:22px;grid-template-columns:1fr;align-items:start}
+@media (min-width:1100px){.sala{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.ahora{background:var(--papel);border:1px solid var(--linea);border-top:6px solid #e0902a;border-radius:8px;padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.ahora .et{font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ambar)}
+.ahora .hora{font-family:var(--display);font-weight:700;font-size:22px;color:var(--azul);font-variant-numeric:tabular-nums}
+.ahora h1{font-size:clamp(28px,3vw,44px);line-height:1.1;text-wrap:balance}
+.ahora .resta{font-size:16px;color:var(--tenue)}
+.sala>*{min-width:0}.btn,button{max-width:100%}.acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.btn,button{font:inherit;font-weight:600;padding:11px 16px;border-radius:6px;border:1px solid #123651;background:#123651;color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.sec,button.sec{background:var(--papel);color:var(--tinta);border-color:var(--linea)}
+.btn.chico{padding:6px 11px;font-size:14.5px}
+.btn.off{background:var(--bruma);color:var(--tenue);border:1px dashed var(--linea);cursor:default}
+.nav2{display:flex;gap:10px;margin-top:10px;padding-top:12px;border-top:1px solid var(--linea)}
+.nav2 .sig{margin-left:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{font-size:14.5px;font-weight:600;padding:5px 11px;border:1px solid var(--linea);border-radius:999px;text-decoration:none;color:var(--azul);background:var(--papel)}
+.chips a:hover{background:var(--bruma)}
+.preg{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:center;font-size:16px}
+.preg b{font-family:var(--display);color:var(--azul)}
+.col h2{position:sticky;top:0}
+.fila{display:grid;grid-template-columns:104px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;background:var(--papel);color:var(--tinta);border:1px solid var(--linea);border-left:5px solid var(--linea);border-radius:5px;padding:9px 12px;margin-bottom:6px;font-weight:400}
+.fila .h{font-family:var(--display);font-weight:700;color:var(--azul);font-variant-numeric:tabular-nums;font-size:15px}
+.fila .t{font-size:16px}
+.fila .d{font-size:13px;color:var(--tenue);white-space:nowrap}
+.fila .d{white-space:normal}@media (max-width:600px){.fila{grid-template-columns:92px 1fr}.fila .d{grid-column:2}}
+.fila.pausa{background:transparent;border-style:dashed}
+.fila.sel{border-left-color:var(--azul);box-shadow:0 0 0 2px var(--bruma)}
+.fila.ahora-f{border-left-color:#e0902a;box-shadow:0 0 0 2px #e0902a66}
+.fila.pasado{opacity:.5}
+.votos{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));list-style:none;padding:0;margin:14px 0 0}
+.votos li{background:var(--papel);border:1px solid var(--linea);border-radius:8px;padding:14px 16px}
+.votos li strong{display:block;color:var(--marino);margin-bottom:10px}
+.recursos{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));list-style:none;padding:0;margin:0 0 22px}
+.recursos li>*{display:block;height:100%;background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:12px 16px;text-decoration:none;color:var(--tinta)}
+.recursos strong{color:var(--azul);display:block}
+.recursos small{color:var(--tenue);font-size:13.5px}
+.proy{position:fixed;inset:0;background:#0d2233;color:#fff;z-index:20;display:none;flex-direction:column;padding:4vh 5vw;overflow:auto}
+.proy.on{display:flex}
+.proy h2{color:#fff;font-size:clamp(24px,3.6vw,48px);margin:0 0 .3em}
+.proy .qrc{flex:1;display:flex;align-items:center;justify-content:center;gap:6vw;flex-wrap:wrap}
+.proy .qrc #qr-g{background:#fff;padding:2.2vh;border-radius:12px}
+.proy .qrc p{font-size:clamp(18px,2.2vw,34px);max-width:16em;line-height:1.25;margin:0}
+.proy .pie{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:2vh;color:#c2d2e2;font-size:clamp(14px,1.4vw,20px);word-break:break-all}
+.proy button{background:#ffffff18;border-color:#ffffff44}
+footer{max-width:1600px;width:100%;margin:0 auto;padding:10px 24px 18px;font-size:13.5px;color:var(--tenue)}
+.tbar{max-width:1600px;width:100%;margin:0 auto;padding:8px 24px 10px}
+.tb-pista{position:relative;height:34px;margin-top:16px;border-radius:6px;background:#e8eef3}
+.tb-s{position:absolute;top:0;bottom:0;border-right:2px solid #fff;opacity:.55;cursor:pointer}
+.tb-a{background:#123651}.tb-p{background:#4e8bc4}.tb-m{background:#18649d}.tb-pausa{background:#c9d5df}
+.tb-s.tb-pas{opacity:.25}.tb-s.tb-on{opacity:1;box-shadow:inset 0 0 0 3px #e0902a}
+.tb-h{position:absolute;top:-17px;transform:translateX(-50%);font:600 12px var(--cuerpo,Arial);color:#5a6b78;font-style:normal}
+.tb-ya{position:absolute;top:-6px;bottom:-6px;width:4px;margin-left:-2px;background:#e0902a;border-radius:2px;box-shadow:0 0 0 2px #fff}
+.tb-txt{margin-top:8px;font-size:16px;line-height:1.35}.tb-txt b{font-family:var(--display,Arial)}.tb-q{color:#5a6b78}
+</style>
+</head>
+<body>
+<div class="cinta"><div class="in"><b>Consenso EOT · Sesión presencial · 5 de diciembre</b>
+  <nav aria-label="Vistas"><a href="#agenda" data-v="agenda">Agenda</a><a href="#votacion" data-v="votacion">Votación</a><a href="#recursos" data-v="recursos">Fichas y recursos</a></nav>
+  <span id="reloj">--:--</span></div></div>
+<div class="tbar" id="tbar" aria-label="Barra de tiempo de la jornada"></div>
+<main>
+  <section id="v-agenda">
+    <div class="sala">
+      <div class="ahora" id="ahora" aria-live="polite"></div>
+      <div class="col"><h2>Agenda del sábado 5 de diciembre</h2><div id="col-a"></div></div>
+    </div>
+  </section>
+  <section id="v-votacion" hidden>
+    <h1>Votación por sección</h1>
+    <p class="tenue">Una votación al final de cada sección, anónima y desde el celular. Los resultados no se muestran en la sala: se analizan después para el manuscrito. Cada sección también tiene su código en la última diapositiva de su presentación.</p>
+    <ul class="votos" id="ul-votos"></ul>
+  </section>
+  <section id="v-recursos" hidden>
+    <h1>Fichas de evidencia y recursos</h1>
+    <p class="tenue">Las fichas resumen la evidencia de cada pregunta (resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y fuentes). Son material de consulta si el panel lo pide; no son recomendaciones.</p>
+    <div id="rec-fichas"></div>
+    <h3>Otros</h3>
+    <ul class="recursos" id="ul-otros"></ul>
+  </section>
+</main>
+<footer>Estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia. Convoca: Asociación Colombiana de Endocrinología, Diabetes y Metabolismo. Secretaría técnica: Festina Lente. Atajos: ← y → cambian de bloque.</footer>
+
+<div class="proy" id="proy" role="dialog" aria-modal="true" aria-label="Código para votar">
+  <h2 id="proy-t"></h2>
+  <div class="qrc"><div id="qr-g"></div><p id="qr-txt"></p></div>
+  <div class="pie"><span id="proy-pie"></span><button id="proy-x">Cerrar</button></div>
+</div>
+
+<script>
+const BASE_PRES = "https://carlosestebanbuiles.github.io/presentaciones/";
+const CARPETA = BASE_PRES + "c/festina-lente/ace/consenso-eot-5-dic-2026/";
+const D = {"bloques": [{"ini": "8:15", "fin": "8:30", "tipo": "espera", "titulo": "Espera y llegada del panel", "slug": "eot-sesion-00-espera", "n": 1, "sec": [{"t": "Inicio", "d": 1}]}, {"ini": "8:30", "fin": "9:00", "tipo": "apertura", "titulo": "Apertura y explicación del método", "slug": "eot-sesion-01-apertura", "n": 7, "sec": [{"t": "Inicio", "d": 1}, {"t": "Agenda", "d": 2}, {"t": "Reglas", "d": 3}, {"t": "Método", "d": 4}, {"t": "Cómo leer", "d": 5}, {"t": "Ronda 1", "d": 6}, {"t": "Cómo se vota", "d": 7}]}, {"ini": "9:00", "fin": "10:20", "tipo": "seccion", "titulo": "V01 · Reconocimiento y evaluación inicial", "slug": "eot-sesion-01-v01", "n": 42, "sec": [{"t": "Inicio", "d": 1}, {"t": "P01", "d": 2}, {"t": "P02", "d": 3}, {"t": "P03", "d": 4}, {"t": "P04", "d": 5}, {"t": "P05", "d": 6}, {"t": "Aprobación en bloque", "d": 7}, {"t": "A votar", "d": 10}, {"t": "Votación", "d": 27}, {"t": "Anexo", "d": 29}], "cod": "V01", "preguntas": [{"n": 1, "t": "Reconocimiento temprano"}, {"n": 2, "t": "Evaluación inicial"}, {"n": 3, "t": "Amenaza visual"}, {"n": 4, "t": "Confirmación diagnóstica"}, {"n": 5, "t": "Caracterización clínica"}], "votar": 17, "bloque": 13, "form": "https://ee.kobotoolbox.org/0DOMKZO0"}, {"ini": "10:20", "fin": "10:35", "tipo": "pausa", "titulo": "Pausa"}, {"ini": "10:35", "fin": "11:00", "tipo": "seccion", "titulo": "V02 · Impacto y remisión", "slug": "eot-sesion-02-v02", "n": 20, "sec": [{"t": "Inicio", "d": 1}, {"t": "P06", "d": 2}, {"t": "P07", "d": 3}, {"t": "Aprobación en bloque", "d": 4}, {"t": "A votar", "d": 6}, {"t": "Votación", "d": 9}, {"t": "Anexo", "d": 11}], "cod": "V02", "preguntas": [{"n": 6, "t": "Impacto en la persona"}, {"n": 7, "t": "Remisión especializada"}], "votar": 3, "bloque": 9, "form": "https://ee.kobotoolbox.org/8lk5jjvC"}, {"ini": "11:00", "fin": "12:25", "tipo": "seccion", "titulo": "V03 · Tratamiento", "slug": "eot-sesion-03-v03", "n": 35, "sec": [{"t": "Inicio", "d": 1}, {"t": "P08", "d": 2}, {"t": "P09", "d": 3}, {"t": "P10", "d": 4}, {"t": "P11", "d": 6}, {"t": "Aprobación en bloque", "d": 7}, {"t": "A votar", "d": 9}, {"t": "Votación", "d": 21}, {"t": "Anexo", "d": 23}], "cod": "V03", "preguntas": [{"n": 8, "t": "Prevención y soporte"}, {"n": 9, "t": "Enfermedad leve"}, {"n": 10, "t": "Enfermedad moderada a severa"}, {"n": 11, "t": "Tratamiento de amenaza visual"}], "votar": 12, "bloque": 12, "form": "https://ee.kobotoolbox.org/XbjS8oY5"}, {"ini": "12:25", "fin": "13:25", "tipo": "pausa", "titulo": "Almuerzo"}, {"ini": "13:25", "fin": "14:10", "tipo": "seccion", "titulo": "V04 · Seguridad y secuelas", "slug": "eot-sesion-04-v04", "n": 24, "sec": [{"t": "Inicio", "d": 1}, {"t": "P12", "d": 2}, {"t": "P13", "d": 4}, {"t": "Aprobación en bloque", "d": 5}, {"t": "A votar", "d": 7}, {"t": "Votación", "d": 13}, {"t": "Anexo", "d": 15}], "cod": "V04", "preguntas": [{"n": 12, "t": "Seguridad terapéutica"}, {"n": 13, "t": "Secuelas y rehabilitación"}], "votar": 6, "bloque": 9, "form": "https://ee.kobotoolbox.org/ZVgP9eVc"}, {"ini": "14:10", "fin": "14:25", "tipo": "seccion", "titulo": "V05 · Seguimiento, continuidad y educación", "slug": "eot-sesion-05-v05", "n": 26, "sec": [{"t": "Inicio", "d": 1}, {"t": "P14", "d": 2}, {"t": "P15", "d": 3}, {"t": "P16", "d": 4}, {"t": "Aprobación en bloque", "d": 5}, {"t": "A votar", "d": 8}, {"t": "Votación", "d": 9}, {"t": "Anexo", "d": 11}], "cod": "V05", "preguntas": [{"n": 14, "t": "Seguimiento"}, {"n": 15, "t": "Continuidad"}, {"n": 16, "t": "Educación y decisiones"}], "votar": 1, "bloque": 15, "form": "https://ee.kobotoolbox.org/2ze8ClIp"}, {"ini": "14:25", "fin": "14:40", "tipo": "pausa", "titulo": "Pausa"}, {"ini": "14:40", "fin": "15:20", "tipo": "seccion", "titulo": "V06 · Organización y calidad", "slug": "eot-sesion-06-v06", "n": 27, "sec": [{"t": "Inicio", "d": 1}, {"t": "P17", "d": 2}, {"t": "P18", "d": 3}, {"t": "P19", "d": 4}, {"t": "Aprobación en bloque", "d": 5}, {"t": "A votar", "d": 7}, {"t": "Votación", "d": 14}, {"t": "Anexo", "d": 16}], "cod": "V06", "preguntas": [{"n": 17, "t": "Organización y acceso"}, {"n": 18, "t": "Calidad asistencial"}, {"n": 19, "t": "Equipo multidisciplinario"}], "votar": 7, "bloque": 11, "form": "https://ee.kobotoolbox.org/JPnqGIfW"}, {"ini": "15:20", "fin": "15:45", "tipo": "parametros", "titulo": "Parámetros numéricos: los más dispersos", "slug": "eot-sesion-08-parametros", "n": 12, "sec": [{"t": "Inicio", "d": 1}, {"t": "Sin dispersión", "d": 2}, {"t": "A discutir", "d": 4}]}, {"ini": "15:45", "fin": "16:00", "tipo": "cierre", "titulo": "Cierre y próximos pasos", "slug": "eot-sesion-09-cierre", "n": 3, "sec": [{"t": "Inicio", "d": 1}]}], "fichas": [{"n": 1, "t": "Reconocimiento temprano", "slug": "eot-ficha-p01"}, {"n": 2, "t": "Evaluación inicial", "slug": "eot-ficha-p02"}, {"n": 3, "t": "Amenaza visual", "slug": "eot-ficha-p03"}, {"n": 4, "t": "Confirmación diagnóstica", "slug": "eot-ficha-p04"}, {"n": 5, "t": "Caracterización clínica", "slug": "eot-ficha-p05"}, {"n": 6, "t": "Impacto en la persona", "slug": "eot-ficha-p06"}, {"n": 7, "t": "Remisión especializada", "slug": "eot-ficha-p07"}, {"n": 8, "t": "Prevención y soporte", "slug": "eot-ficha-p08"}, {"n": 9, "t": "Enfermedad leve", "slug": "eot-ficha-p09"}, {"n": 10, "t": "Enfermedad moderada a severa", "slug": "eot-ficha-p10"}, {"n": 11, "t": "Tratamiento de amenaza visual", "slug": "eot-ficha-p11"}, {"n": 12, "t": "Seguridad terapéutica", "slug": "eot-ficha-p12"}, {"n": 13, "t": "Secuelas y rehabilitación", "slug": "eot-ficha-p13"}, {"n": 14, "t": "Seguimiento", "slug": "eot-ficha-p14"}, {"n": 15, "t": "Continuidad", "slug": "eot-ficha-p15"}, {"n": 16, "t": "Educación y decisiones", "slug": "eot-ficha-p16"}, {"n": 17, "t": "Organización y acceso", "slug": "eot-ficha-p17"}, {"n": 18, "t": "Calidad asistencial", "slug": "eot-ficha-p18"}, {"n": 19, "t": "Equipo multidisciplinario", "slug": "eot-ficha-p19"}], "forms": [{"cod": "V01", "t": "Reconocimiento y evaluación inicial", "url": "https://ee.kobotoolbox.org/0DOMKZO0", "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYwAAAGMAQAAAADhQqjnAAAC7klEQVR4Xu1cW5KjMAy0tuYfbpD7H2tuACfwVqv9Sjb7IX9QFO6uqUyGmAE3QpJbIpZTEOef4A4pJe0ShRiLQoxF8STGUs6DJ9v8/Zbzgd/4aPOfBnz0pOlrLlHMMrZlAnZ1pPxrxcxO45ZxgAJf9KqIMTJmZrb7G3+FddF9nXV7HSDGZGNB/HyMz+duW7Ytp3P/z3JAJEexOGOfNpa2bB4i4dNgbJ6ZvWFxxjT9KIqNNZdl25FTgpnBlcHYaGaDTxPJUYgxT7ocxX3t8Gawrle1rLcBYiyKxRmDHxvzLrw/LZ+WuZ1LS8XKjsUNZnL6tpflJFzZaUUxo3VRPWPQLMMmjxKEjhLFbRmr+djgr5CAVd2V4ZOvHCPtInrtl2esryuhWrjI77GSMlmBB80dS07Z2H3dxW2NH9EQ2n4rHtFlMUR6UYk6Pzf64NvORScWxbWMeTkJ+ViV93u4fLlnc6vzKsC1JxaATiyKCxnbMvJ5M7islvP/C+VjShVmzBL5mHk+D+kV8fHAn1WABarsr3xMNjZlY/CWTMbamxI0fTsCJfVYXwT4yAsdbAw6sSiuYaysK+HBfOXojmvHunJsG6syrNeVrjkxHSWK2zLW65UIkYybVDBqDPUFJvxXKTXddy63JXnxEyv5GOGJGVSyIroygA62J31Mt1jUvQ6ql3fAUiUbBLH2D4s4Jn1sdac0aWO9dZ+6axVgP5r5YYSysRmSJ67L03bpnfy1At5WmqPV2QsymkiOB4vFd3nLx5DbUygrVcvWEHsw7ZdApFssfov5urLaD3N+tlvn0tU/9I+VQvnEUbRLFA9kbHjsyLvICPoxb4Ltav8Tpx/BA69+BBPT//LMSD9i9W/UzfAICT6bOIp2ieLJjLE4Tt9VHuZtfT6/6lHULTZh/J/PJaHZlWVxf9CyCbMompfq0sRRtEsUT2Ls2/ddDCpZ18rq11+oRzFqLstnF9+eS6potaRWE/ctIjkKMRaFGIticcb+ApG7TSA/BXmkAAAAAElFTkSuQmCC"}, {"cod": "V02", "t": "Impacto y remisión", "url": "https://ee.kobotoolbox.org/8lk5jjvC", "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYwAAAGMAQAAAADhQqjnAAAC9ElEQVR4Xu1cQXLDIAyETu/OD/r/Z+UH4QXqaCUwTg+tNJmOg3enBzs2QyQUsSyiVUoQ7SPYoJTCJlHQY1HQY1Gs5LEiMmWyTeQBb2xyuB7QF1Yyn7ZEkfDYJyLKAqtUiy5cSCl1k2qP5hcyvSS+GJtEcXaP1VrrDUa1WlqVh34idw06D7/xwultieDs4xLBW9myiQaY6HSpOc1ib8db2fILaEsUr/DYJhpUiC7NaaU4Q2OMOV7h5N+xUi/gY2BfPieCeultQ/5q1R5NC4OVzKctUWQ91pRt1Tqxr1upX5grLa0dXsj2EgN7ieK0HtM8Nsuwglux9AX+//QCOX907C/vMehjkMWUdyFx6a0R/v65Ph2gPhbGxcPSg8dZmQGS2C7GQjSzMKMGe/mklPi9dJ3fFH5ksJHT5hWlB54+TfTCJlGs5LG+rgQBU20fzhg6v15vD/xJXxKsZD5tiSLhMcyVxsT6NuXOymx+HHOlJTrmsTAS47JSE4+xwfydmHk4TVMkOb9jpdH/H1v2PDay2aH0ApiXAMxj4TT2T0N52i82ZbCpsGdeYPocipUmOf/lAyYRydBgWz2U9GAjSdpN89f2MP7PvSTOlUAixiZx1aZFkP993uwrAupjjLFsjGlY6u4kNsDrrchdi8d8mdkh96rbl9hXSkVyIvjZJIrTesz3K10fa1Wgg3n566iMNWWDCyv+xDKR7Jx/aGKuXcyimaHvY3JdGc0vqXFZqZcffGyQMdsfNwG28zRqsJcPmGTwe/UYKvYPtH8cIQFb833MbC9BJG0Jgr1EkfDY87kko/Vj43IvgoW+AZ6W6IVNoljQY+PY0Z7HRPxcEopgd4V2RfMjWHD0I3iB+VZZbZ26XtHPj+hhJS0te0EvfwB7ieJtPGb6mNX2jzw2qi9AzN7Glj+AtkSR8NjzuSTXxCaJzA6JW3k/6FmiFzaJYjmPTceOdGlpJT02Y04TZXfTcubHQPOj8OOTAfB/Q4XBsIyCHovi4h77Bt5WtB8jwbJ2AAAAAElFTkSuQmCC"}, {"cod": "V03", "t": "Tratamiento", "url": "https://ee.kobotoolbox.org/XbjS8oY5", "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYwAAAGMAQAAAADhQqjnAAACyUlEQVR4Xu1cW47DIBCD1f7TG+z9j9UbJCdgNS8gaX/MRxQFW6sVQolSHHeYMdBcE4j9B7whpcRbUJAxFGQMxZMYS7UOkaxIu27SWTen5XRB3Z40fI4FxSxjRTTlWio1/9X8Svml6irSPlww/RQMs2PBwKegmGDs156RU0pFIlfds/1Zv7SPF1Bj6FshYyfGLGpZ4EqqNOk5gCSjIGMHSBq255w1jkV6Ro0NoGBQOGM9yVddeRq2Z0vMZNLsVQBJRrE4Y5qPRfYlM2PZcqmWjUmjbNIeLmB2gSpsecZEY2cbtuX8e5b2+QKSjIKMyWwoCZimYWKObTE/bp6SyXSpetN5k4yhWJwxN8FaLelGWThmzYn1SrPQg11cMBPD92TewlerJU1yrisrMK3GlMx/4im8BcWTGAsPVtJ7UVG29H5I8uv+soStakXAuRKVy/KMxXJkWBYWtdrSkrfMuLB+xjEYi8ty0Jh5+/Y/+m19fJw0qTFYYqtrTBhr/qqsg7/Vr6iyFN4KzOOKEklGsThjH3GsVQFj+Bo6GcdQhS0fx/r2MBOV7R9Tj6LHNys5o4cko1icsfAuNKvv+xK1PSZjLjPm/KsLZuL7It6FL1A2+6JsXmYGdHeZrF1qx8RTeAuKJzHW1yttO2KshrvMsm5TtO2LgScNn2NBMcuYqEgN2OwNqy7N3rfFSt9Rxjg2TTKG2VeJ4ZqnDC5rbOnvjuvJHDN7ljk/jGte5W2f8v1c0ujB9sVKrzRvOxZ+MBQXMjaeS0op/6mJEXOluxnMxxwXvhcMt/1gH+eSxlrSDiXZ+rhtiGU+dt9XeVuNnT+Yn6x8e/IvMjPfLBaYSDIWXfitjDjWMRyutCTfwlds7KHGqDEUPle2KVK15Har60rNMTPK9DKSjGJxxr6cS2rnxIdkbDxWsjhjHD4K/6kBAPxtKBiUJQoyhmJxxv4Bp23J6e4eTeoAAAAASUVORK5CYII="}, {"cod": "V04", "t": "Seguridad y secuelas", "url": "https://ee.kobotoolbox.org/ZVgP9eVc", "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYwAAAGMAQAAAADhQqjnAAAC2ElEQVR4Xu1cbW7lIAyEVf+HG+z9j9UbhBOw8hfQl0qryQ8UhRk9RelrosDEtQdjN7cEov4Bb0gp8RYUZAwFGUPxJsZSa5MnO1o7xzfyq0M/HXLBm6bPuaC4y9jRDCmlXFKqWX449eRMcjJdwMCHvhUyZozlnMW67Pxvy0WPenK5gCSj2JyxrytfLckn1Sx+rObLomBzxjh9FJ+MtdbEp+WckkRJcWjhygIkGcXmjLkfG86qlpaSWNhxZnVocm6ezbE5Y5w+CmWsmusSa3INZmvJI/TYdAEVLErx9oyJH/tQXKLBQom1qkHzB60kGcXmjHkSzHMXPRWmJ5a48NzFqRFTchqbM8bpo4h1ZS1NPrKKzKrELFb6sWaJm9RjAtoYCo2VlqAwK1JL0y9LqsXMzMR/REySjGJzxiz86dFy+913hR/rsTKu2ZwxTh9G30XqBubGFubn2sw2m7hfSRuD4bkL2/s2YW9JDEtcjL0k3cekIKGNwSY2xUo3M4uYgRFJ+844YyWMG+/lTbdErJyqetzGotaim1n4ujdNn3NBcYOxofattmdYlObH/JtYDjA/xliJGqWZkLksd1y2tAxt5qvLXqlIzX/nD/nGe3nTLeG+ugazoDmy+tPCk+tK5mDvGH8UVP/MVPyi/7s8ox6D8SandH8uVlmdy5Rx1eKxGVEre/8pCPgUFI9lLDR/oEuvHi5drY3VwWPnwoGhWMeYV49pSb+bljoxOVpRmTq0cGvrBgaCA0OxkLG57ciT+UOneRLjaO3b+koWDgwDB4ZiKWOjL+loJsy8Z8R0Wpb+kZjA0oEh4MBQrGHsl74kzYmdsl8ZJYvaplSyl5CtGRifguKxjF1sTHtGrGZMet+ieUTgfXCPnQsHhmINY5+11vMmeCRdY+Se/18zMD4FxbMZm/uSiiZgTX3V3L690bJX+FPzo+9+e8aubeD/A/83FAyaJQoyhmJzxv4B0Q/4+00dUK0AAAAASUVORK5CYII="}, {"cod": "V05", "t": "Seguimiento, continuidad y educación", "url": "https://ee.kobotoolbox.org/2ze8ClIp", "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYwAAAGMAQAAAADhQqjnAAACy0lEQVR4Xu1cQW4bMQxcFb3LP+j/n5Uf7L5ABTkkV3YKFCP0UKxmEARrex1FkwlFDSm3cZC4fpBvOI5Db2EhxliIMRZPYuwYY4pk3a/7OPoYZ9DyccM4nzR9zYXFKmN9ABhvfLXjONrL1dVHe5nqphtWR+GgUVj8t4z9xExMVd0i17herY922RP+sEF5dYOSK/ZvL8Y+GLOo5QuoBTFXGp6ZIJJZbM5YxLHCQMi6Xha+PD37tvHcnDFNn0Vo7BbS9RpXszSsn1gvG9bQ+weLZBabM+Yay+zLFTXsCyz2M5Q23aDsglXY9oyZxt5WQyT5LioLaP7wfbkUySzEmGX1rZmcWmtwMMocQ0pmab/rzfN/McZic8bCYoUVFjhzXzk5sXjVn9mcMU2fRionLm67FW4/jFm/Dk9DGqOxuSwjH0OebwmYbyQj53cM+Bielfkec3PGNH0aFceqWHkjF03DmRUlxTEam8vyzsQ+q5aZ/FeqhkVTGqMltrvGgjHsHPEdcQwlpCokTRUlkcxic8ZyX3maX3Gvif7wzvlRwYwbNmdM02eRHizs/SobVaXysnBmzRi3EyuSWYixu5aEzjGYsbgI18KNslwuxRiLzRmzONbQ/jpdoJesHAxvHosopwyWVdj2jJU/hgbFbE1MZyxMM381IZJZbM5YJvOZ5IdLNteYCig2KeenIY29IYXkPFaNss6VyB/bXTCL/y+W4gPor8BCCW9/areOWLc6ConFuZDQKCxWGZuPHfVhYvuVLT0wMeZ0bHkUDqtz4aBRWCwwlu0W07FKeK3VaBG/hPouAgsk6y1vwGnKKipZ1yK2A15jUo+iwjgb+P7AWI8jb7iowmVdiOR/QPLf8aRRPs8leZOYn+HN00nlx+Z53idNX3NhscDYt3NJVZeE74ptZhYCHAuj6C0snsRYfNQAAX02FI0nCUZzYSHGWCww9hvvUbvr3RcwCAAAAABJRU5ErkJggg=="}, {"cod": "V06", "t": "Organización y calidad", "url": "https://ee.kobotoolbox.org/JPnqGIfW", "qr": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYwAAAGMAQAAAADhQqjnAAACt0lEQVR4Xu1cW26DMBC0q/7DDXr/Y/UG+ASudna9mET9GL4iPCNUJQQHeTrs007thUT7IgeUUjSEhRhjIcZYPI2xmtiDirrbURo+2F8ueNr0SWj6LL5twHb4sIqjt723aj506/b2eoEcH0uxGAt1wV6VUvoBaf300irk1/18XiDGpDESsGMzYLtKq337LxsQySzE2AVmtbZu1gy2y8QWjjQhxlgszljYsbRZHS6yujXbDovQEK1NRm1xxjR9FmDM88cKdf0MNbmv9L/TBYrHWIqXZ8zs2Bx4RUbpJz3sv16wPGPSGI3euxmrcfjbwBFpZpw87OJ+iGQWizN20RgkZLoKdaWvRBYwlLY4Y5o+i+ErPdTHaAv4/RhfZg70fCuSWSzOGNxfmi8gK7H2YpxJUyZfySps+QjWQyz4wQTiMc8o47z7SrQApDFpjIQx5l3vWWnZHL8gKv8imcXijJ29pEtDHD3x3tCqRCUWVTJflrE4Y5o+i4z5TT+x1sLrGG3vngVM6QAcqkhmIcagIsRguWzMSZw9ZnQwTYlijIUYcz9oa3v671AX+koR/KcpizaTGGOxOGOjBuvlVs8lz3LryDojo1ReKTN+43kJFTmiwo9qxtkTh/amj27cRUNYPImx7BBFKSyKrtm+zMVjZxPzSdPXXFjcZCytlof9Uecfiy4yKhvLrW/ehYTuwuJjGXur8I/QKzzmNU5TnV9pNSv9YGz4wRiOUobbsbN9mWswPvd5uTt9DroLi2Astx1ZgcL3Io000xfBjkaSHmRpjMUrY+YrW/VCWQhv3kIijUljNF73vuVWETjHo7Yaq6/RwURlVg8yi8UZe9uX5FvFfTuSCWyP9iV64upX6hFjH7BgbN6X5Gsrmu2szG87ozX1K1c3Sjc0ht+1oKDfhqJx4/+iISzEGIsnMfYHcvqHc5CxiKwAAAAASUVORK5CYII="}]};
+const AG = D.bloques;
+// Para probar otro momento: agregue ?hora=10:05 a la dirección (simula el sábado 5 de diciembre a esa hora).
+const SIM = new URLSearchParams(location.search).get("hora");
+function reloj() {
+  if (SIM && /^\d{1,2}:\d{2}$/.test(SIM)) { const [h, m] = SIM.split(":").map(Number); return { hoy: true, m: h * 60 + m, txt: SIM.padStart(5, "0") }; }
+  const n = new Date();
+  return { hoy: n.getFullYear() === 2026 && n.getMonth() === 11 && n.getDate() === 5, m: n.getHours() * 60 + n.getMinutes(),
+           txt: String(n.getHours()).padStart(2, "0") + ":" + String(n.getMinutes()).padStart(2, "0") };
+}
+const mins = h => { const [a, b] = h.split(":").map(Number); return a * 60 + b; };
+const hhmm = m => Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const visor = (slug, n) => BASE_PRES + slug + "/visor.html" + (n ? "#" + n : "");
+const TB_INI = 8 * 60, TB_FIN = 16 * 60, pct = m => (100 * (Math.min(Math.max(m, TB_INI), TB_FIN) - TB_INI) / (TB_FIN - TB_INI)).toFixed(2) + "%";
+const tipoBarra = b => b.tipo === "pausa" ? "pausa" : (b.tipo === "seccion" ? "m" : (b.tipo === "parametros" ? "p" : "a"));
+let sel = null;
+
+// Barra de tiempo
+const TB = document.getElementById("tbar");
+TB.innerHTML = `<div class="tb-pista">` + AG.map((b, i) => `<span class="tb-s tb-${tipoBarra(b)}" data-i="${i}" style="left:${pct(mins(b.ini))};width:calc(${pct(mins(b.fin))} - ${pct(mins(b.ini))})" title="${b.ini} – ${b.fin} · ${esc(b.titulo)}"></span>`).join("") +
+  [8, 9, 10, 11, 12, 13, 14, 15, 16].map(h => `<i class="tb-h" style="left:${pct(h * 60)}">${h}</i>`).join("") + `<b class="tb-ya" hidden></b></div><div class="tb-txt"></div>`;
+TB.querySelectorAll(".tb-s").forEach(s => s.addEventListener("click", () => { sel = +s.dataset.i; tic(); }));
+
+const esPausa = b => b.tipo === "pausa";
+const enCurso = () => { const r = reloj(); return r.hoy ? AG.findIndex(b => r.m >= mins(b.ini) && r.m < mins(b.fin)) : -1; };
+const resumenBloque = b => b.tipo === "seccion" ? `${b.n} diapositivas · ${b.votar} a votar` : (b.slug ? `${b.n} diapositiva${b.n === 1 ? "" : "s"}` : "");
+
+function pintaAgenda() {
+  document.getElementById("col-a").innerHTML = AG.map((b, i) =>
+    `<button class="fila${esPausa(b) ? " pausa" : ""}" data-i="${i}"><span class="h">${b.ini} – ${b.fin}</span><span class="t">${esc(b.titulo)}</span><span class="d">${esc(resumenBloque(b))}</span></button>`).join("");
+  document.querySelectorAll(".fila").forEach(f => f.addEventListener("click", () => { sel = +f.dataset.i; tic(); }));
+}
+
+function pintaAhora(i, vivo) {
+  const b = AG[i], r = reloj();
+  let h = `<span class="et">${vivo ? "En curso" : (r.hoy ? "Bloque elegido" : "Sábado 5 de diciembre de 2026 · Medellín")}</span>` +
+          `<span class="hora">${b.ini} – ${b.fin} · ${mins(b.fin) - mins(b.ini)} min</span><h1>${esc(b.titulo)}</h1>`;
+  if (vivo) h += `<span class="resta">Quedan ${mins(b.fin) - r.m} minutos de este bloque.</span>`;
+  const acc = [];
+  if (b.slug) acc.push(`<a class="btn" href="${esc(visor(b.slug))}" target="presentacion">Presentar este bloque · ${b.n} diapositiva${b.n === 1 ? "" : "s"}</a>`);
+  if (b.form) acc.push(`<button class="sec" id="b-qr">Proyectar el código para votar</button>`, `<a class="btn sec" href="${esc(b.form)}" target="_blank" rel="noopener">Abrir el formulario</a>`);
+  if (acc.length) h += `<div class="acc">${acc.join("")}</div>`;
+  if (b.slug && b.sec && b.sec.length > 1) {
+    h += `<h3>Ir a una parte de la presentación</h3><div class="chips">` + b.sec.map(s => `<a href="${esc(visor(b.slug, s.d))}" target="presentacion">${esc(s.t.replace(/^V0\d · /, ""))}</a>`).join("") + `</div>`;
+  }
+  if (b.preguntas) {
+    h += `<h3>Fichas de evidencia de esta sección</h3><div class="preg">` + b.preguntas.map(q => {
+      const f = D.fichas.find(x => x.n === q.n);
+      return `<b>P${String(q.n).padStart(2, "0")}</b><span>${esc(q.t)}</span><a class="btn sec chico" href="${esc(visor(f.slug))}" target="ficha">Abrir ficha</a>`;
+    }).join("") + `</div>`;
+    h += `<p class="tenue">${b.bloque} afirmaciones se aprueban en bloque y ${b.votar} se votan hoy.</p>`;
+  }
+  const ant = i > 0 ? i - 1 : null, sig = i < AG.length - 1 ? i + 1 : null;
+  h += `<div class="nav2">` + (ant !== null ? `<button class="sec" data-ir="${ant}">← ${esc(AG[ant].titulo.slice(0, 34))}</button>` : "") +
+       (sig !== null ? `<button class="sec sig" data-ir="${sig}">${esc(AG[sig].titulo.slice(0, 34))} →</button>` : "") + `</div>`;
+  if (sel !== null && r.hoy) h += `<div class="acc"><button class="sec" id="volver">Volver al bloque en curso</button></div>`;
+  document.getElementById("ahora").innerHTML = h;
+  document.querySelectorAll("#ahora [data-ir]").forEach(x => x.addEventListener("click", () => { sel = +x.dataset.ir; tic(); }));
+  const q = document.getElementById("b-qr"); if (q) q.addEventListener("click", () => proyectaQR(b.form, "Votación · " + b.titulo));
+  const v = document.getElementById("volver"); if (v) v.addEventListener("click", () => { sel = null; tic(); });
+}
+
+function tic() {
+  const r = reloj(), c = enCurso();
+  document.getElementById("reloj").textContent = r.txt;
+  const segs = TB.querySelectorAll(".tb-s");
+  segs.forEach((s, k) => { s.classList.toggle("tb-on", c === k); s.classList.toggle("tb-pas", r.hoy && r.m >= mins(AG[k].fin)); });
+  const ya = TB.querySelector(".tb-ya"), tx = TB.querySelector(".tb-txt");
+  if (!r.hoy) { ya.hidden = true; tx.innerHTML = "La barra marca la hora el sábado 5 de diciembre. Para probarla, agregue <code>?hora=10:05</code> a la dirección."; }
+  else { ya.hidden = false; ya.style.left = pct(r.m);
+    tx.innerHTML = c >= 0 ? `<b>${r.txt}</b> · Deberíamos ir en: <b>${esc(AG[c].titulo)}</b> <span class="tb-q">(hasta las ${AG[c].fin}; quedan ${mins(AG[c].fin) - r.m} min)</span>` : `<b>${r.txt}</b> · Fuera de la agenda.`; }
+  const i = sel !== null ? sel : (c >= 0 ? c : (r.hoy && r.m < TB_INI + 15 ? 0 : 0));
+  document.querySelectorAll(".fila").forEach(f => { const k = +f.dataset.i;
+    f.classList.toggle("ahora-f", k === c); f.classList.toggle("sel", k === i && k !== c); f.classList.toggle("pasado", r.hoy && r.m >= mins(AG[k].fin)); });
+  pintaAhora(i, i === c);
+}
+
+// Código QR proyectado
+const P = document.getElementById("proy");
+function proyectaQR(url, titulo) {
+  const f = D.forms.find(z => z.url === url);
+  document.getElementById("proy-t").textContent = titulo;
+  const lado = Math.round(Math.min(innerHeight * 0.58, innerWidth * 0.42));
+  document.getElementById("qr-g").innerHTML = `<img src="${f.qr}" width="${lado}" height="${lado}" alt="Código QR del formulario" style="display:block;image-rendering:pixelated">`;
+  document.getElementById("qr-txt").textContent = "Abra la cámara del celular y apunte al código. Su voto es anónimo.";
+  document.getElementById("proy-pie").textContent = url;
+  P.classList.add("on"); if (P.requestFullscreen) P.requestFullscreen().catch(() => {});
+}
+function cierra() { P.classList.remove("on"); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); }
+document.getElementById("proy-x").addEventListener("click", cierra);
+
+// Vistas
+document.getElementById("ul-votos").innerHTML = D.forms.map(f => `<li><strong>${f.cod} · ${esc(f.t)}</strong><div class="acc"><button class="sec" data-qr="${f.cod}">Proyectar el código</button><a class="btn sec" href="${esc(f.url)}" target="_blank" rel="noopener">Abrir el formulario</a></div></li>`).join("");
+document.querySelectorAll("[data-qr]").forEach(x => x.addEventListener("click", () => { const f = D.forms.find(z => z.cod === x.dataset.qr); proyectaQR(f.url, "Votación · " + f.cod + " · " + f.t); }));
+const grupos = AG.filter(b => b.tipo === "seccion");
+document.getElementById("rec-fichas").innerHTML = grupos.map(b => `<h3>${esc(b.titulo)}</h3><ul class="recursos">` + b.preguntas.map(q => {
+  const f = D.fichas.find(x => x.n === q.n);
+  return `<li><a href="${esc(visor(f.slug))}" target="ficha"><strong>P${String(q.n).padStart(2, "0")} · ${esc(q.t)}</strong><small>Ficha de evidencia</small></a></li>`; }).join("") + `</ul>`).join("");
+document.getElementById("ul-otros").innerHTML =
+  `<li><a href="${esc(CARPETA)}" target="presentacion"><strong>Carpeta de la sesión</strong><small>Todas las presentaciones del día, en el sitio de presentaciones</small></a></li>` +
+  `<li><a href="${esc(CARPETA + "soporte-fichas-de-evidencia/")}" target="presentacion"><strong>Carpeta de fichas de evidencia</strong><small>P01 a P19</small></a></li>`;
+function vista() {
+  const v = (location.hash || "#agenda").slice(1); const k = ["agenda", "votacion", "recursos"].includes(v) ? v : "agenda";
+  for (const s of ["agenda", "votacion", "recursos"]) document.getElementById("v-" + s).hidden = s !== k;
+  document.querySelectorAll(".cinta nav a").forEach(a => a.toggleAttribute("aria-current", a.dataset.v === k) || a.removeAttribute("aria-current"));
+  document.querySelectorAll(".cinta nav a").forEach(a => { if (a.dataset.v === k) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+}
+addEventListener("hashchange", vista);
+addEventListener("keydown", e => {
+  if (e.key === "Escape") cierra();
+  if (P.classList.contains("on") || document.getElementById("v-agenda").hidden) return;
+  const r = reloj(), c = enCurso(), i = sel !== null ? sel : (c >= 0 ? c : 0);
+  if (e.key === "ArrowRight" && i < AG.length - 1) { sel = i + 1; tic(); }
+  if (e.key === "ArrowLeft" && i > 0) { sel = i - 1; tic(); }
+});
+pintaAgenda(); vista(); tic(); setInterval(tic, 15000);
+</script>
+</body>
+</html>
