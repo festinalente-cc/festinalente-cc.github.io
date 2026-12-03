@@ -91,7 +91,7 @@ footer{max-width:1600px;width:100%;margin:0 auto;padding:10px 24px 18px;font-siz
 </head>
 <body>
 <div class="cinta"><div class="in"><b>Consenso EOT · Sesión presencial · 5 de diciembre</b>
-  <nav aria-label="Vistas"><a href="#agenda" data-v="agenda">Agenda</a><a href="#votacion" data-v="votacion">Votación</a><a href="#recursos" data-v="recursos">Fichas y recursos</a></nav>
+  <nav aria-label="Vistas"><a href="#agenda" data-v="agenda">Agenda</a><a href="#votacion" data-v="votacion">Votación</a><a href="#recursos" data-v="recursos">Fichas y recursos</a><a href="https://claude.ai/artifact/RSJcbcnYh57CgttusvVkVH" target="consulta" rel="noopener" title="Se abre en Claude; solo el moderador">Preguntar a Claude ↗</a></nav>
   <span id="reloj">--:--</span></div></div>
 <div class="tbar" id="tbar" aria-label="Barra de tiempo de la jornada"></div>
 <main>
@@ -225,6 +225,7 @@ document.getElementById("rec-fichas").innerHTML = grupos.map(b => `<h3>${esc(b.t
   const f = D.fichas.find(x => x.n === q.n);
   return `<li><a href="${esc(visor(f.slug))}" target="ficha"><strong>P${String(q.n).padStart(2, "0")} · ${esc(q.t)}</strong><small>Ficha de evidencia</small></a></li>`; }).join("") + `</ul>`).join("");
 document.getElementById("ul-otros").innerHTML =
+  `<li><a href="https://claude.ai/artifact/RSJcbcnYh57CgttusvVkVH" target="consulta" rel="noopener"><strong>Preguntar a Claude · consulta del moderador</strong><small>Fichas y afirmaciones con datos de la ronda 1; requiere cuenta de Claude. No se proyecta.</small></a></li>` +
   `<li><a href="${esc(CARPETA)}" target="presentacion"><strong>Carpeta de la sesión</strong><small>Todas las presentaciones del día, en el sitio de presentaciones</small></a></li>` +
   `<li><a href="${esc(CARPETA + "soporte-fichas-de-evidencia/")}" target="presentacion"><strong>Carpeta de fichas de evidencia</strong><small>P01 a P19</small></a></li>`;
 function vista() {
