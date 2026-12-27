@@ -39,3 +39,5 @@
 @media (max-width: 590px) { .rev-barra { position: static; } .rev-contador { margin-left: 0; width: 100%; } }
 .py-cuerpo > .py-contenido { min-width: 0; }
 .rev-barra select { max-width: 100%; width: 100%; }
+
+.rev-novedad { border-color: var(--slate); background: var(--slate); color: #fff; }

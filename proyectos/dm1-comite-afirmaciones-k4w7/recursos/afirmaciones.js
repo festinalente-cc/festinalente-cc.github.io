@@ -97,6 +97,15 @@ window.DM1_AFIRMACIONES = {
 "equipo": true
 },
 {
+"id": "A01.10",
+"p": "P01",
+"bloque": "",
+"texto": "Al elegir un sistema de MCG se priorizan los que cumplen estándares reconocidos de exactitud, incluida la exactitud en el rango de hipoglucemia.",
+"fuentes": "0674, 2815",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A02.1",
 "p": "P02",
 "bloque": "",
@@ -145,6 +154,24 @@ window.DM1_AFIRMACIONES = {
 "equipo": false
 },
 {
+"id": "A02.7",
+"p": "P02",
+"bloque": "",
+"texto": "En adultos con DM1, un aumento de 5 puntos porcentuales en el tiempo en rango se considera un cambio clínicamente relevante.",
+"fuentes": "1317",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
+"id": "A02.8",
+"p": "P02",
+"bloque": "",
+"texto": "El coeficiente de variación se interpreta junto con el tiempo en rango, porque una variabilidad baja puede coexistir con glucosa fuera de rango.",
+"fuentes": "0717",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A03.1",
 "p": "P03",
 "bloque": "",
@@ -191,6 +218,24 @@ window.DM1_AFIRMACIONES = {
 "texto": "En Colombia, donde las bombas disponibles permiten automatización, la bomba sin automatización tiene un papel limitado frente al sistema automatizado.",
 "fuentes": "INVIMA; comentarios del panel",
 "equipo": false
+},
+{
+"id": "A03.7",
+"p": "P03",
+"bloque": "",
+"texto": "Toda persona que usa bomba de insulina tiene un plan de respaldo escrito ante falla de la bomba: acceso a insulina basal, dosis temporales para múltiples dosis, insumos para medir cetonas y reglas para días de enfermedad.",
+"fuentes": "0661",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
+"id": "A03.8",
+"p": "P03",
+"bloque": "",
+"texto": "Cuando ambos grupos usan MCG, la evidencia disponible no muestra ventaja de la bomba sin automatización sobre las múltiples dosis en HbA1c ni en tiempo en rango; son pocos estudios y la certeza es baja.",
+"fuentes": "2251, 1238",
+"equipo": false,
+"novedad": "Nueva"
 },
 {
 "id": "A04.1",
@@ -247,6 +292,24 @@ window.DM1_AFIRMACIONES = {
 "texto": "La reducción del malestar por diabetes es un beneficio del AID que se considera al decidir su uso.",
 "fuentes": "1187, 1665",
 "equipo": false
+},
+{
+"id": "A04.8",
+"p": "P04",
+"bloque": "",
+"texto": "Cuando hay más de un sistema disponible, el asa cerrada híbrida avanzada es preferible a la híbrida de primera generación.",
+"fuentes": "1554, 2358",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
+"id": "A04.9",
+"p": "P04",
+"bloque": "",
+"texto": "La evidencia disponible no muestra que el AID aumente la hipoglucemia grave ni la cetoacidosis frente a la bomba con sensor o las múltiples dosis; los eventos son pocos y la certeza es baja.",
+"fuentes": "2358, 2355, 2312, 1948",
+"equipo": false,
+"novedad": "Nueva"
 },
 {
 "id": "A05.1",
@@ -313,6 +376,15 @@ window.DM1_AFIRMACIONES = {
 "equipo": true
 },
 {
+"id": "A05.9",
+"p": "P05",
+"bloque": "Uso diario",
+"texto": "Con un AID, los carbohidratos se estiman y se ingresan antes de la comida; la corrección automática del sistema no reemplaza el anuncio de la comida.",
+"fuentes": "1175",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A06.1",
 "p": "P06",
 "bloque": "",
@@ -361,12 +433,22 @@ window.DM1_AFIRMACIONES = {
 "equipo": false
 },
 {
+"id": "A06.7",
+"p": "P06",
+"bloque": "",
+"texto": "En adultos con DM1 que usan MCG, bomba o AID, los datos se revisan de forma remota a intervalos regulares, cada mes como referencia, y con mayor frecuencia cuando el control es inestable.",
+"fuentes": "0661",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A07.1",
 "p": "P07",
 "bloque": "",
-"texto": "En adultos con DM1 con múltiples dosis, los análogos basales son preferibles a la insulina NPH, por menor hipoglucemia grave y nocturna.",
-"fuentes": "1978, 1234, 1160, 1162, 2356",
-"equipo": false
+"texto": "En adultos con DM1 con múltiples dosis, los análogos basales son preferibles a la insulina NPH, por menor hipoglucemia nocturna y, con menos consistencia entre revisiones, menor hipoglucemia grave.",
+"fuentes": "1978, 1234, 1160, 1162, 2356, 2311, 2363",
+"equipo": false,
+"novedad": "Redacción cambiada el 27 de diciembre"
 },
 {
 "id": "A07.2",
@@ -401,6 +483,15 @@ window.DM1_AFIRMACIONES = {
 "equipo": false
 },
 {
+"id": "A07.6",
+"p": "P07",
+"bloque": "",
+"texto": "Los análogos basales de primera generación se aplican a la misma hora cada día; los de segunda generación admiten mayor flexibilidad en el horario de aplicación.",
+"fuentes": "0717",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A08.1",
 "p": "P08",
 "bloque": "",
@@ -425,6 +516,15 @@ window.DM1_AFIRMACIONES = {
 "equipo": false
 },
 {
+"id": "A08.4",
+"p": "P08",
+"bloque": "",
+"texto": "En adultos con DM1, las insulinas basales semanales se asocian con más hipoglucemia clínicamente significativa y grave que la insulina degludec diaria.",
+"fuentes": "2396, 2252",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A09.1",
 "p": "P09",
 "bloque": "",
@@ -444,9 +544,10 @@ window.DM1_AFIRMACIONES = {
 "id": "A09.3",
 "p": "P09",
 "bloque": "",
-"texto": "La insulina prandial se aplica antes de la comida; la aplicación durante o después de la comida queda para cuando la ingesta es incierta.",
-"fuentes": "0935",
-"equipo": false
+"texto": "En adultos con DM1, la insulina prandial se aplica antes de la comida, y el análogo rápido 15 a 20 minutos antes siempre que sea posible; la aplicación durante o después de la comida queda para cuando la ingesta es incierta.",
+"fuentes": "0935, 2258, 0717",
+"equipo": false,
+"novedad": "Redacción cambiada el 27 de diciembre"
 },
 {
 "id": "A09.4",
@@ -455,6 +556,15 @@ window.DM1_AFIRMACIONES = {
 "texto": "La insulina humana regular queda como opción prandial en adultos con DM1 solo cuando no hay acceso a análogos.",
 "fuentes": "1160, 1275",
 "equipo": false
+},
+{
+"id": "A09.5",
+"p": "P09",
+"bloque": "",
+"texto": "En comidas con alto contenido de grasa y proteína, aumentar la dosis prandial o extender el bolo es una opción para mejorar la glucosa posprandial.",
+"fuentes": "2051",
+"equipo": false,
+"novedad": "Nueva"
 },
 {
 "id": "A10.1",
@@ -609,6 +719,15 @@ window.DM1_AFIRMACIONES = {
 "equipo": false
 },
 {
+"id": "A12.9",
+"p": "P12",
+"bloque": "",
+"texto": "Antes de una actividad física planeada, el adulto con DM1 que usa AID fija una meta de glucosa más alta una a dos horas antes y reduce el bolo de la comida previa; durante la actividad toma carbohidratos de absorción rápida si la glucosa del sensor desciende.",
+"fuentes": "1150",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A13.1",
 "p": "P13",
 "bloque": "",
@@ -636,9 +755,10 @@ window.DM1_AFIRMACIONES = {
 "id": "A13.4",
 "p": "P13",
 "bloque": "",
-"texto": "Frente a la insulina NPH, los análogos basales son costo-efectivos en la mayoría de los análisis, sobre todo por la reducción de hipoglucemia.",
-"fuentes": "2395, 2345",
-"equipo": false
+"texto": "Frente a la insulina NPH, los análogos basales son costo-efectivos en la mayoría de los análisis; en la evaluación colombiana, la glargina U-100 y la NPH resultaron equivalentes, y detemir y degludec no fueron costo-efectivas a largo plazo.",
+"fuentes": "2395, 2345, Orozco 2025",
+"equipo": false,
+"novedad": "Redacción cambiada el 27 de diciembre"
 },
 {
 "id": "A13.5",
@@ -713,6 +833,24 @@ window.DM1_AFIRMACIONES = {
 "equipo": true
 },
 {
+"id": "A14.9",
+"p": "P14",
+"bloque": "Equidad y regulación",
+"texto": "Hace falta que la regulación colombiana de los sistemas de MCG incorpore criterios estandarizados de exactitud y vigilancia poscomercialización.",
+"fuentes": "0674",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
+"id": "A14.10",
+"p": "P14",
+"bloque": "Equidad y regulación",
+"texto": "Cuando el MCG depende de un teléfono inteligente, se ofrece un lector independiente a quien no tiene un teléfono compatible o no puede usarlo.",
+"fuentes": "0674",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A15.1",
 "p": "P15",
 "bloque": "",
@@ -759,6 +897,15 @@ window.DM1_AFIRMACIONES = {
 "texto": "El entrenamiento en tecnología y la educación terapéutica son actividades clínicas que requieren tiempo asignado y reconocimiento en la contratación.",
 "fuentes": "",
 "equipo": true
+},
+{
+"id": "A15.7",
+"p": "P15",
+"bloque": "",
+"texto": "La educación terapéutica por medios digitales es una alternativa cuando la presencial no es accesible; en DM1 no ha mostrado ser superior a la presencial.",
+"fuentes": "1616, 2269",
+"equipo": false,
+"novedad": "Nueva"
 },
 {
 "id": "A16.1",
@@ -897,6 +1044,42 @@ window.DM1_AFIRMACIONES = {
 "equipo": true
 },
 {
+"id": "A17.9",
+"p": "P17",
+"bloque": "",
+"texto": "La vacuna recombinante contra herpes zóster es apropiada en adultos con DM1 menores de 50 años, por su mayor riesgo de zóster frente a la población sin diabetes.",
+"fuentes": "2949, 2992",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
+"id": "A17.10",
+"p": "P17",
+"bloque": "",
+"texto": "En adultos con DM1 de 60 a 74 años, el uso de insulina es por sí solo un factor de riesgo que justifica la vacuna contra el VSR.",
+"fuentes": "2558, 2555",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
+"id": "A17.11",
+"p": "P17",
+"bloque": "",
+"texto": "En adultos con DM1 vacunados contra hepatitis B se verifica la respuesta (anti-HBs) después de completar el esquema, y se repite la serie completa cuando no hay respuesta.",
+"fuentes": "2826, 2980",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
+"id": "A17.12",
+"p": "P17",
+"bloque": "",
+"texto": "Al vacunar contra COVID-19, el adulto con DM1 recibe información de que pueden presentarse cambios glucémicos leves y transitorios, que no contraindican la vacunación.",
+"fuentes": "1637",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A18.1",
 "p": "P18",
 "bloque": "Definición y tamizaje",
@@ -1025,6 +1208,15 @@ window.DM1_AFIRMACIONES = {
 "equipo": false
 },
 {
+"id": "A19.10",
+"p": "P19",
+"bloque": "Metas con MCG",
+"texto": "En embarazadas con DM1 que usan MCG, la meta de referencia es más de 70 % del tiempo entre 63 y 140 mg/dL.",
+"fuentes": "0712, 1381",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A20.1",
 "p": "P20",
 "bloque": "",
@@ -1129,6 +1321,15 @@ window.DM1_AFIRMACIONES = {
 "equipo": true
 },
 {
+"id": "A21.7",
+"p": "P21",
+"bloque": "",
+"texto": "En adultos con DM1 en hemodiálisis, la dosis de insulina prandial previa a la sesión se reduce al menos 25 %, y el esquema se ajusta según el horario de la diálisis y las glucemias antes y después de ella.",
+"fuentes": "0930",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A22.1",
 "p": "P22",
 "bloque": "Hospital y periodo perioperatorio",
@@ -1161,12 +1362,31 @@ window.DM1_AFIRMACIONES = {
 "equipo": false
 },
 {
+"id": "A22.9",
+"p": "P22",
+"bloque": "Hospital y periodo perioperatorio",
+"texto": "Antes de una cirugía electiva en un adulto con DM1, la meta de HbA1c es menor de 8 %, y la glucosa perioperatoria se mantiene entre 100 y 180 mg/dL.",
+"fuentes": "9116",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
+"id": "A22.10",
+"p": "P22",
+"bloque": "Hospital y periodo perioperatorio",
+"texto": "En el periodo perioperatorio y en cuidado crítico, las decisiones de dosificación de insulina se basan en glucemia capilar o sanguínea; el MCG sirve de guía y no las reemplaza.",
+"fuentes": "1245, 9116",
+"equipo": false,
+"novedad": "Nueva"
+},
+{
 "id": "A22.5",
 "p": "P22",
 "bloque": "Terapias adyuvantes",
-"texto": "En adultos con DM1, las terapias adyuvantes no insulínicas no reemplazan la insulina; ninguna está aprobada para DM1 en Colombia y su uso fuera de indicación se reserva para casos seleccionados, con decisión compartida y seguimiento por un equipo con experiencia.",
+"texto": "En adultos con DM1, las terapias adyuvantes no insulínicas no reemplazan la insulina; ninguna está aprobada para DM1 en Colombia y su uso fuera de indicación se reserva para casos seleccionados, con decisión compartida, educación sobre cetoacidosis, medición de cetonas en sangre y seguimiento por un equipo con experiencia.",
 "fuentes": "2349, 1996, 2170, 2321, 9109",
-"equipo": false
+"equipo": false,
+"novedad": "Redacción cambiada el 27 de diciembre"
 },
 {
 "id": "A22.6",
@@ -1193,7 +1413,7 @@ window.DM1_AFIRMACIONES = {
 "equipo": true
 }
 ],
-"version": "2026-12-26b",
+"version": "2026-12-27a",
 "provisionales": [
 "P01",
 "P02",

@@ -103,7 +103,8 @@
     var cab = el("div", { class: "rev-cab" }, [
       el("strong", { text: a.id }),
       a.bloque ? el("span", { class: "rev-bloque", text: a.bloque }) : null,
-      a.equipo ? el("span", { class: "rev-marca", text: "Propuesta del equipo" }) : null
+      a.equipo ? el("span", { class: "rev-marca", text: "Propuesta del equipo" }) : null,
+      a.novedad ? el("span", { class: "rev-marca rev-novedad", text: a.novedad }) : null
     ]);
     var texto = el("p", { class: "rev-texto", text: a.texto });
     var fuentes = a.fuentes ? el("p", { class: "rev-fuentes", text: "Fuentes: " + a.fuentes }) : el("p", { class: "rev-fuentes", text: "Sin fuente citada: propuesta a partir de comentarios del panel." });
