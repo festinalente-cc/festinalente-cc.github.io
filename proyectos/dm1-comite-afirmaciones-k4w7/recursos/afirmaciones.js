@@ -1276,17 +1276,19 @@ window.DM1_AFIRMACIONES = {
 "id": "A21.1",
 "p": "P21",
 "bloque": "",
-"texto": "En adultos con DM1 con enfermedad renal avanzada o en diálisis, la HbA1c es poco confiable, y el MCG es la forma preferida de evaluar el control glucémico.",
-"fuentes": "1181, 9106, Rhee 2025",
-"equipo": false
+"texto": "En adultos con DM1 con enfermedad renal avanzada o en diálisis, la HbA1c es poco confiable y el MCG la complementa para evaluar el control glucémico, aunque la evidencia de su beneficio en diálisis es escasa.",
+"fuentes": "1181, 9106, 0932, 2307, Rhee 2025",
+"equipo": false,
+"novedad": "Redacción cambiada el 27 de diciembre"
 },
 {
 "id": "A21.2",
 "p": "P21",
 "bloque": "",
-"texto": "Los adultos con DM1 con enfermedad renal avanzada o en diálisis tienen alto riesgo de hipoglucemia y son candidatos prioritarios para MCG con alarmas.",
-"fuentes": "9106, 1160, Rhee 2025, ADA 2027 7.12",
-"equipo": false
+"texto": "Los adultos con DM1 con enfermedad renal avanzada o en diálisis tienen alto riesgo de hipoglucemia, y el MCG con alarmas es una opción razonable para ellos, con evidencia directa escasa en diálisis.",
+"fuentes": "9106, 1160, 2307, Rhee 2025, ADA 2027 7.12",
+"equipo": false,
+"novedad": "Redacción cambiada el 27 de diciembre"
 },
 {
 "id": "A21.3",
@@ -1413,7 +1415,7 @@ window.DM1_AFIRMACIONES = {
 "equipo": true
 }
 ],
-"version": "2026-12-27a",
+"version": "2026-12-27b",
 "provisionales": [
 "P01",
 "P02",

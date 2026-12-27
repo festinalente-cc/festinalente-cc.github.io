@@ -11,7 +11,7 @@ Para cada afirmación elija una opción. Si elige **Ajustar**, edite el texto en
 
 No hace falta terminar de una vez: lo que marque queda guardado en este navegador y se envía a la hoja del proyecto.
 
-**Actualización del 27 de diciembre.** Se incorporó la segunda tanda de evidencia: hay 24 afirmaciones nuevas y 4 con la redacción cambiada (A07.1, A09.3, A13.4 y A22.5). Todas llevan una marca oscura junto al código.
+**Actualización del 27 de diciembre.** Se incorporó la segunda tanda de evidencia: hay 24 afirmaciones nuevas y 6 con la redacción cambiada (A07.1, A09.3, A13.4, A21.1, A21.2 y A22.5). Todas llevan una marca oscura junto al código.
 
 <div id="rev-app"><p>Cargando las afirmaciones…</p></div>
 
