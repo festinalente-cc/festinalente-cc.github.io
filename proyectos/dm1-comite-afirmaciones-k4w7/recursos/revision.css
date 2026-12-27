@@ -1,0 +1,41 @@
+/* Revisión de afirmaciones: usa las variables del sitio (charcoal, line, paper, muted). */
+.rev-barra { position: sticky; top: 84px; z-index: 5; background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--charcoal); padding: 16px 18px; margin: 28px 0 10px; display: grid; gap: 12px; }
+.rev-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.rev-fila label { font-size: .82rem; font-weight: 600; letter-spacing: .04em; }
+.rev-barra input[type=text], .rev-barra select { font: inherit; font-size: .92rem; padding: 8px 10px; border: 1px solid var(--line); background: var(--white); color: var(--charcoal); }
+.rev-barra input[type=text] { width: 130px; text-transform: uppercase; }
+.rev-barra select { flex: 1 1 220px; min-width: 0; }
+.rev-contador { margin-left: auto; font-size: .95rem; }
+.rev-progreso { height: 4px; background: var(--line); }
+.rev-progreso span { display: block; height: 100%; width: 0; background: var(--charcoal); transition: width .3s; }
+.rev-check { font-weight: 500 !important; letter-spacing: 0 !important; white-space: nowrap; }
+.rev-boton { font: inherit; font-size: .85rem; font-weight: 600; padding: 9px 16px; border: 1px solid var(--charcoal); background: var(--charcoal); color: var(--white); cursor: pointer; }
+.rev-boton.secundario { background: var(--white); color: var(--charcoal); }
+.rev-boton:focus-visible, .rev-barra input:focus-visible, .rev-barra select:focus-visible, .rev-item textarea:focus-visible, .rev-nueva textarea:focus-visible { outline: 2px solid var(--slate); outline-offset: 2px; }
+.rev-aviso { margin: 0 !important; font-size: .84rem; color: var(--muted); }
+.rev-aviso.alerta { color: #8a2c1c; font-weight: 600; }
+.rev-version { font-size: .82rem; color: var(--muted); }
+.rev-pregunta { margin-top: 54px; }
+.rev-pregunta h2 { font-size: clamp(1.4rem, 2.2vw, 1.9rem) !important; margin-bottom: 14px !important; }
+.rev-cuenta { font-size: .8rem; font-weight: 600; color: var(--muted); letter-spacing: .04em; white-space: nowrap; }
+.rev-nota { font-size: .88rem; color: var(--slate); border-left: 3px solid var(--brand-grey); padding: 6px 12px; background: var(--paper); }
+.rev-item { border: 1px solid var(--line); border-left: 4px solid var(--line); background: var(--white); padding: 16px 18px; margin: 0 0 14px; }
+.rev-item.hecha.queda { border-left-color: #3f6b52; }
+.rev-item.hecha.ajustar { border-left-color: #a8741a; }
+.rev-item.hecha.retirar { border-left-color: #8a2c1c; }
+.rev-cab { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; margin-bottom: 6px; }
+.rev-cab strong { font-size: .95rem; }
+.rev-bloque { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.rev-marca { font-size: .72rem; font-weight: 600; border: 1px solid var(--brand-grey); padding: 1px 7px; color: var(--slate); }
+.rev-texto { margin: 0 0 6px !important; color: var(--charcoal); font-size: 1.02rem; line-height: 1.6; }
+.rev-fuentes { margin: 0 0 12px !important; font-size: .8rem; color: var(--muted); }
+.rev-opciones { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.rev-op { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line); padding: 7px 14px; font-size: .88rem; font-weight: 600; cursor: pointer; }
+.rev-op input { accent-color: var(--charcoal); margin: 0; }
+.rev-op:has(input:checked) { border-color: var(--charcoal); background: var(--paper); }
+.rev-prop label, .rev-nueva label { display: block; font-size: .78rem; font-weight: 600; letter-spacing: .04em; margin-bottom: 4px; color: var(--slate); }
+.rev-item textarea, .rev-nueva textarea { width: 100%; font: inherit; font-size: .95rem; line-height: 1.5; padding: 9px 11px; border: 1px solid var(--line); background: var(--white); color: var(--charcoal); resize: vertical; margin-bottom: 8px; }
+.rev-nueva { border-top: 1px dashed var(--line); padding-top: 12px; margin-top: 18px; }
+@media (max-width: 590px) { .rev-barra { position: static; } .rev-contador { margin-left: 0; width: 100%; } }
+.py-cuerpo > .py-contenido { min-width: 0; }
+.rev-barra select { max-width: 100%; width: 100%; }

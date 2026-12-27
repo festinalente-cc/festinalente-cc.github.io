@@ -1,0 +1,26 @@
+publicar: true
+
+titulo: Consenso DM1 · Revisión de las afirmaciones
+subtitulo: Espacio del comité académico para revisar la redacción de las afirmaciones antes de la ronda 1.
+cliente: Asociación Colombiana de Endocrinología, Diabetes y Metabolismo (ACE)
+codigo: DM1-2026
+inicio: 2026-10
+fin_previsto: 2027-03
+fase: Ejecución
+
+equipo_titulo: Equipo del proyecto
+equipo:
+  - nombre: Alex Ramírez-Rincón
+    rol: Coordinación científica, ACE
+  - nombre: Carlos E. Builes-Montaño, MD, PhD
+    rol: Coordinación metodológica, Festina Lente
+
+ahora:
+  titulo: Revisar las 145 afirmaciones
+  texto: >-
+    Para cada afirmación indique si queda como está, si hay que ajustarla o si se retira. Puede hacerlo por partes:
+    lo que marque se guarda en este navegador y en la hoja del proyecto.
+  enlace: 01-afirmaciones/
+  boton: Abrir la revisión
+
+pie_texto: Esta página es de uso interno del comité académico y del equipo; por favor no comparta el enlace.
