@@ -60,7 +60,7 @@ window.DM1_AFIRMACIONES = {
 "id": "A01.5",
 "p": "P01",
 "bloque": "",
-"texto": "El beneficio del MCG depende de usar el sensor lo más cercano posible a diario, con entrega ininterrumpida de los insumos.",
+"texto": "El beneficio del MCG depende de su uso continuo, idealmente todos los días.",
 "fuentes": "9107",
 "equipo": false
 },
@@ -68,20 +68,28 @@ window.DM1_AFIRMACIONES = {
 "id": "A01.6",
 "p": "P01",
 "bloque": "",
-"texto": "Cuando el uso continuo no es factible, el MCG intermitente o profesional por periodos es una alternativa para ajustar el tratamiento, preferible a no usar MCG.",
-"fuentes": "9107, 1238, 1181, 0678",
+"texto": "El uso continuo del MCG requiere la entrega ininterrumpida de sensores e insumos.",
+"fuentes": "9107",
 "equipo": false
 },
 {
 "id": "A01.7",
 "p": "P01",
 "bloque": "",
-"texto": "La elección del tipo de sensor se individualiza según las necesidades, las habilidades, las preferencias y el riesgo de hipoglucemia de la persona.",
-"fuentes": "9107, 1020",
+"texto": "Cuando el uso continuo no es factible, el MCG intermitente o profesional por periodos es una alternativa para ajustar el tratamiento, preferible a no usar MCG.",
+"fuentes": "9107, 1238, 1181, 0678",
 "equipo": false
 },
 {
 "id": "A01.8",
+"p": "P01",
+"bloque": "",
+"texto": "La elección entre MCG en tiempo real y MCG de escaneo intermitente se individualiza según las necesidades, las habilidades, las preferencias y el riesgo de hipoglucemia de la persona.",
+"fuentes": "9107, 1020",
+"equipo": false
+},
+{
+"id": "A01.9",
 "p": "P01",
 "bloque": "",
 "texto": "La continuidad del MCG se revalúa periódicamente según el uso del sensor y la respuesta a la indicación por la que se prescribió; ante bajo uso o falta de respuesta, se identifican y abordan las barreras antes de suspenderlo.",
@@ -1185,7 +1193,7 @@ window.DM1_AFIRMACIONES = {
 "equipo": true
 }
 ],
-"version": "2026-12-26",
+"version": "2026-12-26b",
 "provisionales": [
 "P01",
 "P02",

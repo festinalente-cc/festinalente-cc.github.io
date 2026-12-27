@@ -2,7 +2,7 @@
 titulo: "Revisión de las afirmaciones"
 orden: 1
 grupo: "Comité académico"
-resumen: "145 afirmaciones en 22 preguntas. Marque cada una y proponga la redacción cuando haga falta."
+resumen: "146 afirmaciones en 22 preguntas. Marque cada una y proponga la redacción cuando haga falta."
 estilos: ["revision.css"]
 scripts: ["config.js", "afirmaciones.js", "revision.js"]
 ---
